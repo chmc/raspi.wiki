@@ -30,3 +30,6 @@ https://medium.com/@ville.alatalo/oma-s%C3%A4%C3%A4asema-ruuvitagilla-ja-grafana
 
 I'm going to build custom API which responds to Grafana simpod-json-datasource (https://grafana.com/grafana/plugins/simpod-json-datasource).
 Custom API will fetch data from Open weather API (https://openweathermap.org/forecast5).
+
+Weather Conditions and icons
+https://openweathermap.org/weather-conditions
