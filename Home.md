@@ -33,3 +33,13 @@ Custom API will fetch data from Open weather API (https://openweathermap.org/for
 
 Weather Conditions and icons
 https://openweathermap.org/weather-conditions
+
+Azure
+
+When you deploy your app to Azure by using Azure Pipelines and .Net 5, you may run into following situation:
+
+Azure App Service Unable to Target 5.0.100 HTTP Error 500.31 - ANCM Failed to Find Native Dependencies
+
+"The specified version of Microsoft.NetCore.App or Microsoft.AspNetCore.App was not found."
+
+To fix this, it is simple configuration. Follow these instructions: https://stackoverflow.com/a/65116533
