@@ -29,7 +29,7 @@ Follow instructions to setup Raspberry Pi, InfluxDB, Grafana, RuuviTag:
 https://medium.com/@ville.alatalo/oma-s%C3%A4%C3%A4asema-ruuvitagilla-ja-grafanalla-25c823f20a20
 
 I'm going to build custom API which responds to Grafana simpod-json-datasource (https://grafana.com/grafana/plugins/simpod-json-datasource).
-Custom API will fetch data from Open weather API (https://openweathermap.org/forecast5).
+Custom API will fetch data from Open weather API (https://openweathermap.org/api/one-call-api). One call API is free. It gives you lots of detailed weather information we can use (Hourly forecast for 48 hours, daily forecast for 7 days etc).
 
 Weather Conditions and icons
 https://openweathermap.org/weather-conditions
