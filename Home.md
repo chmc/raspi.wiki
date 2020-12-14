@@ -34,6 +34,8 @@ Custom API will fetch data from Open weather API (https://openweathermap.org/api
 Weather Conditions and icons
 https://openweathermap.org/weather-conditions
 
+Icons to separate hourly and daily forecasts I found from Icons8.com (https://icons8.com/). I also use icon directly from this site.
+
 Azure
 
 When you deploy your app to Azure by using Azure Pipelines and .Net 5, you may run into following situation:
