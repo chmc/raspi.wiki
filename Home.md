@@ -1,5 +1,16 @@
-I completed my hobby project with following instructions.
+# Smart weather station with customizable information
 
+Normally RuuviTag and Grafana enabled stations displays current and historic sensor data. This smart weather stations displays also 7 hour and 7 days weather forecast for you home location with beautiful icons. This gives you all the information you need with one glance.
+
+My station configuration:
+- Raspberry Pi 3 model B+
+- One or more RuuviTags sensors (https://ruuvi.com/)
+- 10" tablet for displaying data
+- Azure cloud for hosting weather forecast API
+- Grafana for data graphics
+- InfluxDB for storing sensor data
+
+## Instructions
 Update Raspberry Pi:
 
 https://www.raspberrypi.org/documentation/raspbian/updating.md
