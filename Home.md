@@ -49,6 +49,8 @@ and follow installation instructions https://grafana.com/grafana/plugins/ryantxu
 
 Custom API will fetch data from Open weather API (https://openweathermap.org/api/one-call-api). One call API is free. It gives you lots of detailed weather information we can use (Hourly forecast for 48 hours, daily forecast for 7 days, including icons, etc).
 
+Returned HTML should be table formatted and contain no custom css styling. Grafana removes all style attributes. HTML I designed fits well on 10" screen.
+
 ## Azure
 
 When you deploy your app to Azure by using Azure Pipelines and .Net 5, you may run into following situation:
