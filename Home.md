@@ -1,6 +1,7 @@
-# Smart weather station with customizable information
+# Smart weather station with RuuviTag, Grafana and custom html content
+**Article is still in progress**
 
-Normally RuuviTag and Grafana enabled stations displays current and historic sensor data. This smart weather stations displays also 7 hour and 7 days weather forecast for you home location with beautiful icons. This gives you all the information you need with one glance.
+Normally RuuviTag and Grafana enabled stations displays current and historic sensor data but nothing more. This smart weather stations displays also 7 hour and 7 days weather forecast for your home location with beautiful icons. This gives you all the information you need with one glance.
 
 My station configuration:
 - Raspberry Pi 3 model B+
@@ -39,15 +40,16 @@ Follow instructions to setup Raspberry Pi, InfluxDB, Grafana, RuuviTag:
 
 https://medium.com/@ville.alatalo/oma-s%C3%A4%C3%A4asema-ruuvitagilla-ja-grafanalla-25c823f20a20
 
-I'm going to build custom API which responds to Grafana simpod-json-datasource (https://grafana.com/grafana/plugins/simpod-json-datasource).
-Custom API will fetch data from Open weather API (https://openweathermap.org/api/one-call-api). One call API is free. It gives you lots of detailed weather information we can use (Hourly forecast for 48 hours, daily forecast for 7 days etc).
+## Grafana Ajax plugin
+Use Grafana Ajax plugin to display custom html from API we build next.
+Get plugin from here https://grafana.com/grafana/plugins/ryantxu-ajax-panel
+and follow installation instructions https://grafana.com/grafana/plugins/ryantxu-ajax-panel/installation
 
-Weather Conditions and icons
-https://openweathermap.org/weather-conditions
+## Custom API for weather forecast html
 
-Icons to separate hourly and daily forecasts I found from Icons8.com (https://icons8.com/). I also use icon directly from this site.
+Custom API will fetch data from Open weather API (https://openweathermap.org/api/one-call-api). One call API is free. It gives you lots of detailed weather information we can use (Hourly forecast for 48 hours, daily forecast for 7 days, including icons, etc).
 
-Azure
+## Azure
 
 When you deploy your app to Azure by using Azure Pipelines and .Net 5, you may run into following situation:
 
