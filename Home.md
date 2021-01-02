@@ -20,6 +20,18 @@ $ sudo apt update
 $ sudo apt full-upgrade
 ```
 
+### RuuviCollector
+It is good practice to limit RuuviTag measurements data. Otherwise Raspberry Pi SD card may fail sooner than expected because of too many writing operations.
+I limited collector to save measurements every one minute:
+```
+measurementUpdateLimit=60000
+```
+After changing settings, RuuviCollector service needs to be restarted
+```
+sudo systemctl restart ruuvi-collector.service
+```
+
+### Grafana
 Make sure you have latest version of Grafana. I uninstalled itcompletely and then installed it again.
 
 https://stackoverflow.com/questions/42904482/how-to-completely-uninstall-grafana/54529406#54529406
