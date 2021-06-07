@@ -31,6 +31,26 @@ After changing settings, RuuviCollector service needs to be restarted
 sudo systemctl restart ruuvi-collector.service
 ```
 
+### Schedule automatic Pi reboot
+It might be good idea to schedule Raspberry Pi to reboot once per day. Otherwise Ruuvi collector might get stuck and wont collect the data anymore.
+* Open your terminal.
+* Enter the following code:
+```
+sudo nano /etc/crontab
+```
+* Type your password and hit 'ENTER'. (It will be invisible.)
+* Use the down arrow of your keyboard to scroll your cursor down to lowest hash. (#)
+* Hit 'ENTER' to lower it, then use your up arrow to edit between them.
+* Add the following line:
+```
+0  0     * * *   root    reboot
+```
+* Once you are satisfied with the changes, use CTRL+X to exit.
+* You will be asked to accept the changes, to which you hit the 'Y' key on your keyboard.
+* Finally, hit the 'ENTER' key to accept the default file name.
+
+Now you are done. Your Raspeberry Pi will reboot every night at midnight.
+
 ### Grafana
 Make sure you have latest version of Grafana. I uninstalled itcompletely and then installed it again.
 
